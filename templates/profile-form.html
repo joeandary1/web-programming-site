@@ -31,7 +31,7 @@
 
             <div class="form-group">
                 <label for="phone">Mobile Number</label>
-                <input type="text" id="phone" name="phone" class="form-control" placeholder="+961 12 345 678">
+                <input type="text" id="phone" name="phone" class="form-control" placeholder="+961 12 345 678"  pattern="\+961\s?[0-9]{2}\s?[0-9]{6}" title="Enter a valid Lebanese phone number">
             </div>
 
             <div class="form-group">
@@ -41,7 +41,7 @@
 
             <div class="form-group">
                 <label for="portfolio">GitHub Portfolio</label>
-                <input type="url" id="portfolio" name="portfolio" class="form-control" placeholder="https://github.com/username">
+                <input type="url" id="portfolio" name="portfolio" class="form-control" placeholder="https://github.com/username" pattern="https://github\.com/[A-Za-z0-9-]+/?">
             </div>
 
             <div class="form-group full-width">
@@ -73,7 +73,7 @@
 
             <div class="form-group">
                 <label for="credits">Credits Completed</label>
-                <input type="number" id="credits" name="credits" class="form-control" placeholder="e.g. 90">
+                <input type="number" id="credits" name="credits" class="form-control" placeholder="e.g. 90" min="0" max="146" step="1">
             </div>
 
             <div class="form-group full-width">
